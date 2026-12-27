@@ -1,9 +1,15 @@
 .env
 __pycache__/
+*.py[cod]
 venv/
+.venv/
 *.sqlite3
 *.db
 *.log
+*.part
+staticfiles/
+logs/
+output/
 unknown_questions.jsonl
 leads.jsonl
 .DS_Store
