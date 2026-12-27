@@ -1,4 +1,12 @@
-# CodeAlpha Internship Projects
+# Waleed — Python & AI Agent Projects
+
+Python developer interested in AI agents and automation for small businesses.
+
+## Featured: FAQ Agent for a Local Business
+
+**[agent-starter-demo](agent-starter-demo)** — a Python agent that answers an academy's repetitive customer questions (fees, timings, admission, and more) in English and Roman Urdu, with a web chat page, lead capture, and automated tests. Run it with `python web_app.py` inside that folder.
+
+---
 
 A collection of projects built during my CodeAlpha internship. Each folder is a separate project — open one to see its own README and code.
 
